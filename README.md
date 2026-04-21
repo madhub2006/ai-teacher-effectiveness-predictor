@@ -1,6 +1,7 @@
 # 🎓 AI-Based Teacher Effectiveness Predictor
 
 > A production-ready Streamlit web application that leverages machine learning
+>🔗 **Live Demo:** https://ai-teacher-effectiveness-predictor-zdhmwj2mk9mvbxsclelhvq.streamlit.app/
 > to predict and compare teacher effectiveness based on academic and professional indicators.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
