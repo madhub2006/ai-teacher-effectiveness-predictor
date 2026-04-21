@@ -51,8 +51,8 @@ which are automatically transformed into five model features before prediction.
 ```
 Teacher-ML-Project/
 │
-├── app.py                  ← Main Streamlit application
-├── generate_model.py       ← Script to create model/scaler/charts
+├── app_1.py                  ← Main Streamlit application
+├── generate_model_1.py       ← Script to create model/scaler/charts
 ├── requirements.txt        ← Python dependencies
 ├── README.md               ← This file
 │
