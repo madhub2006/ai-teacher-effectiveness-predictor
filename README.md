@@ -72,7 +72,7 @@ Teacher-ML-Project/
 ### 1 — Clone / download the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Teacher-ML-Project.git
+git clone https://github.com/madhub2006/ai-teacher-effectiveness-predictor.git
 cd Teacher-ML-Project
 ```
 
